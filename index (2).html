@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServicesMarket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">Services<span>Market.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#services">Services</a>
+            <a href="#about">About Us</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="#contact" class="login">Login</a>
+            <a href="#contact" class="signup">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">YOUR TRUSTED SERVICE MARKETPLACE</p>
+
+            <h1>Find The Perfect<br>
+                <span>Service For Your Needs</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover talented professionals and find the
+                perfect service to bring your ideas to life.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search for a service..."
+                >
+                <button type="button" id="searchBtn">Search</button>
+            </div>
+
+            <p id="searchMessage" aria-live="polite"></p>
+        </div>
+
+        <div class="hero-art">
+            <div class="hero-circle">
+                <span>🧳</span>
+                <h3>Find Your<br>Perfect Service</h3>
+                <p>Everything you need in one place</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+
+        <div class="section-heading">
+            <p>EXPLORE</p>
+            <h2>Popular Categories</h2>
+            <span>Choose the category that matches your needs.</span>
+        </div>
+
+        <div class="categories-container">
+
+            <div class="category-card" data-category="design">
+                <div class="category-icon yellow">🎨</div>
+                <h3>Design</h3>
+                <p>Creative design services</p>
+            </div>
+
+            <div class="category-card" data-category="programming">
+                <div class="category-icon blue">💻</div>
+                <h3>Programming</h3>
+                <p>Web and app development</p>
+            </div>
+
+            <div class="category-card" data-category="writing">
+                <div class="category-icon peach">✍️</div>
+                <h3>Writing</h3>
+                <p>Content and copywriting</p>
+            </div>
+
+            <div class="category-card" data-category="marketing">
+                <div class="category-icon green">📊</div>
+                <h3>Marketing</h3>
+                <p>Grow your business</p>
+            </div>
+
+            <div class="category-card" data-category="photography">
+                <div class="category-icon lavender">📷</div>
+                <h3>Photography</h3>
+                <p>Professional photography</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Featured Services -->
+    <section class="section services-section" id="services">
+
+        <div class="section-heading">
+            <p>OUR SERVICES</p>
+            <h2>Featured Services</h2>
+            <span>Explore services from talented professionals.</span>
+        </div>
+
+        <div class="services-container" id="servicesContainer">
+
+            <article class="service-card" data-category="design">
+                <div class="service-image peach">🎨</div>
+                <div class="service-info">
+                    <span class="service-category">Design</span>
+                    <h3>Professional Logo Design</h3>
+                    <p>Creative logo designs to make your brand stand out.</p>
+                    <div class="service-bottom">
+                        <strong>$25</strong>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="service-card" data-category="programming">
+                <div class="service-image blue">💻</div>
+                <div class="service-info">
+                    <span class="service-category">Programming</span>
+                    <h3>Website Development</h3>
+                    <p>Modern websites designed for your business.</p>
+                    <div class="service-bottom">
+                        <strong>$80</strong>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="service-card" data-category="writing">
+                <div class="service-image yellow">✍️</div>
+                <div class="service-info">
+                    <span class="service-category">Writing</span>
+                    <h3>Content Writing</h3>
+                    <p>Professional content for websites and brands.</p>
+                    <div class="service-bottom">
+                        <strong>$15</strong>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="service-card" data-category="marketing">
+                <div class="service-image green">📊</div>
+                <div class="service-info">
+                    <span class="service-category">Marketing</span>
+                    <h3>Social Media Marketing</h3>
+                    <p>Creative strategies to grow your social media.</p>
+                    <div class="service-bottom">
+                        <strong>$40</strong>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="service-card" data-category="photography">
+                <div class="service-image lavender">📷</div>
+                <div class="service-info">
+                    <span class="service-category">Photography</span>
+                    <h3>Professional Photography</h3>
+                    <p>Beautiful photos for your products and events.</p>
+                    <div class="service-bottom">
+                        <strong>$30</strong>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="service-card" data-category="design">
+                <div class="service-image yellow">🖌️</div>
+                <div class="service-info">
+                    <span class="service-category">Design</span>
+                    <h3>Social Media Design</h3>
+                    <p>Attractive designs for your social media pages.</p>
+                    <div class="service-bottom">
+                        <strong>$20</strong>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults">No services found. Try another search.</p>
+
+    </section>
+
+    <!-- About Us -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+            <p class="eyebrow">WHY CHOOSE US?</p>
+            <h2>Making Services Easier For Everyone</h2>
+
+            <p>
+                ServicesMarket connects customers with skilled
+                professionals. Our goal is to make finding and
+                offering services simple, easy and convenient.
+            </p>
+
+            <a href="#categories" class="explore-btn">Explore Services</a>
+        </div>
+
+        <div class="about-icon">🤝</div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+            <span>Have a question? Send us a message.</span>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" id="contactName"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="contactEmail"
+                   placeholder="Your Email" required>
+
+            <textarea id="contactMessage"
+                      placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+            <p id="contactFeedback" aria-live="polite"></p>
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Services<span>Market.</span></h2>
+        <p>Connecting people with the services they need.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#services">Services</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 ServicesMarket. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
